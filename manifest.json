@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/Updater/main",
     "files":  {
                   "assets_atlas_a":  {
@@ -34,12 +34,12 @@
                                 },
                   "core":  {
                                "name":  "core.pak",
-                               "sha256":  "2144ab702301f4f655b917ef40d4e07c0325cd542c62d2aaeb129c7186705783",
-                               "size":  1236620
+                               "sha256":  "e93173b7b281acfbbaf8b56472cf8dbad81b3f7a948e33bdb0a7916adba86a04",
+                               "size":  1236540
                            },
                   "launcher":  {
                                    "name":  "World.Pool.Tour.exe",
-                                   "sha256":  "00edc2a0aac1f264bbcae145774e3ff79964875e1f680542d48d5efee6d3986b",
+                                   "sha256":  "64b7a00763fd632c3e49942f031f693e645d5fa2c3238b5b985b607d54bee5c9",
                                    "size":  190976
                                }
               }
