@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/Updater/main",
     "files":  {
                   "core":  {
                                "name":  "core.pak",
-                               "sha256":  "d69a77cd34fb016d46483f6e41c27df4d6dfb4fe4057b39994949e4f769bc08a",
-                               "size":  1234780
+                               "sha256":  "0eebb24445c39ea0ed8a3b11e0a54acb93c06aee4a5921402af1dfb123406028",
+                               "size":  1236028
                            },
                   "assets":  {
                                  "name":  "assets.pak",
-                                 "sha256":  "ea98a01aa8e5e035b30299dcf5e64d525fc13a49df42290bc7ecaacacdfe97b6",
+                                 "sha256":  "e95c8a38b9d485d6df388a8e297829d0f56383c9347e2464a9eec2c622c4d20e",
                                  "size":  87094956
                              },
                   "launcher":  {
                                    "name":  "World.Pool.Tour.exe",
-                                   "sha256":  "3bfe327982c9066b447ce255f0c04c1293dc8f532cbcd835c3008970d2f5ba58",
+                                   "sha256":  "c281878789981b105833976401ef909ad628f848db423f7396c4359bd29b0875",
                                    "size":  189952
                                }
               }
