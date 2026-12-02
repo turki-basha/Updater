@@ -1,21 +1,46 @@
 {
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/Updater/main",
     "files":  {
+                  "assets_atlas_a":  {
+                                         "name":  "assets_atlas_a.pak",
+                                         "sha256":  "d2ced57bf8e08c25bc9fcaf7288eb58a49182c02c755af08e5f202d78409ee83",
+                                         "size":  17739164
+                                     },
+                  "assets_atlas_b":  {
+                                         "name":  "assets_atlas_b.pak",
+                                         "sha256":  "63c96dcf19d6bc71c3a7600c7561550fec73e3bea89337157125ea82104ed0e4",
+                                         "size":  10747084
+                                     },
+                  "assets_audio":  {
+                                       "name":  "assets_audio.pak",
+                                       "sha256":  "c48b6e0b4cbed3e8916dff1fb9bdfd2a2216cf4b94c3b235e7bad37ca36294f8",
+                                       "size":  6868828
+                                   },
+                  "assets_bundle":  {
+                                        "name":  "assets_bundle.pak",
+                                        "sha256":  "5fd14de87c8252cbc8f04808c4bd231829ce53d14ced77faa66f622d4c90bec5",
+                                        "size":  35428076
+                                    },
+                  "assets_extracted":  {
+                                           "name":  "assets_extracted.pak",
+                                           "sha256":  "32ef0ba3088cdee770b0cd0a42e0436d473743fdf8ccd1bf9f78332a15670d7a",
+                                           "size":  8146332
+                                       },
+                  "assets_ui":  {
+                                    "name":  "assets_ui.pak",
+                                    "sha256":  "9a169602373c18c8551b6a7777a5eada5ce8bfe2d35905849154393aab62dc2f",
+                                    "size":  8166172
+                                },
                   "core":  {
                                "name":  "core.pak",
-                               "sha256":  "0eebb24445c39ea0ed8a3b11e0a54acb93c06aee4a5921402af1dfb123406028",
-                               "size":  1236028
+                               "sha256":  "2144ab702301f4f655b917ef40d4e07c0325cd542c62d2aaeb129c7186705783",
+                               "size":  1236620
                            },
-                  "assets":  {
-                                 "name":  "assets.pak",
-                                 "sha256":  "e95c8a38b9d485d6df388a8e297829d0f56383c9347e2464a9eec2c622c4d20e",
-                                 "size":  87094956
-                             },
                   "launcher":  {
                                    "name":  "World.Pool.Tour.exe",
-                                   "sha256":  "c281878789981b105833976401ef909ad628f848db423f7396c4359bd29b0875",
-                                   "size":  189952
+                                   "sha256":  "00edc2a0aac1f264bbcae145774e3ff79964875e1f680542d48d5efee6d3986b",
+                                   "size":  190976
                                }
               }
 }
