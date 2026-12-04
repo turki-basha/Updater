@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.1",
+    "version":  "2.0.2",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/Updater/main",
     "files":  {
                   "assets_atlas_a":  {
@@ -29,8 +29,8 @@
                                        },
                   "assets_ui":  {
                                     "name":  "assets_ui.pak",
-                                    "sha256":  "4207602c7c58bfc348370a0ab21d5d87bd5a798367306b19848cb263901dc06a",
-                                    "size":  12874924
+                                    "sha256":  "acce54306d483dd82bc686549760e06fab0c8acaf74c29ab7e8bd836f0a9e90f",
+                                    "size":  12875004
                                 },
                   "core":  {
                                "name":  "core.pak",
@@ -39,7 +39,7 @@
                            },
                   "launcher":  {
                                    "name":  "Pool.Live.Tour.Ultra.exe",
-                                   "sha256":  "cbcf51a91a0f593fbad209bf14c237505c590750a0c32cbaa478d1c894182fad",
+                                   "sha256":  "eeeb6a974e3e6422ddfe541cfeac3f0ae782c66c347b5aa676ee0476021a5de3",
                                    "size":  1963008
                                }
               }
