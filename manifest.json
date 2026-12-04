@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.7",
+    "version":  "2.0.0",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/Updater/main",
     "files":  {
                   "assets_atlas_a":  {
@@ -24,23 +24,23 @@
                                     },
                   "assets_extracted":  {
                                            "name":  "assets_extracted.pak",
-                                           "sha256":  "32ef0ba3088cdee770b0cd0a42e0436d473743fdf8ccd1bf9f78332a15670d7a",
-                                           "size":  8146332
+                                           "sha256":  "cb4c3548a83d05a6c75f758459e5d0ff6d5ae167af9fb119cda9887edba328e9",
+                                           "size":  8255244
                                        },
                   "assets_ui":  {
                                     "name":  "assets_ui.pak",
-                                    "sha256":  "9a169602373c18c8551b6a7777a5eada5ce8bfe2d35905849154393aab62dc2f",
-                                    "size":  8166172
+                                    "sha256":  "bf0f288b29435bbb836e3c9f64c692d9c33be3398dba7db7d95fabe1f289ca4d",
+                                    "size":  12874924
                                 },
                   "core":  {
                                "name":  "core.pak",
-                               "sha256":  "fc8dbb95f3e598eddaa3d1b0dbf53ff684320988a2c572c632752dc67a6d6c87",
-                               "size":  1229004
+                               "sha256":  "4d8b09e309e1b871e61e845375735484fc89d26df7942d827ae4153a8d24ac02",
+                               "size":  195452
                            },
                   "launcher":  {
-                                   "name":  "World.Pool.Tour.exe",
-                                   "sha256":  "64b7a00763fd632c3e49942f031f693e645d5fa2c3238b5b985b607d54bee5c9",
-                                   "size":  190976
+                                   "name":  "Pool.Live.Tour.Ultra.exe",
+                                   "sha256":  "3efd8a83a29adfff06493168a2708e4980968f44804fd5544e2c85040d0cd0ee",
+                                   "size":  1963008
                                }
               }
 }
